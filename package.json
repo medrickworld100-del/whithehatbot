@@ -1,0 +1,14 @@
+{
+  "name": "whitehat-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp de modération et d'automatisation WHITE-HAT",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.4.0"
+  }
+}
